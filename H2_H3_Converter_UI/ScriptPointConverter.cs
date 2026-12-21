@@ -29,7 +29,7 @@ namespace H2_H3_Converter_UI
             loadingForm.UpdateOutputBox("Begin reading scenario script points from XML...", false);
 
             XmlNode root = scenfile.DocumentElement;
-            XmlNodeList pointSetsParentBlock = root.SelectNodes(".//block[@name='source files']");
+            XmlNodeList pointSetsParentBlock = root.SelectNodes(".//block[@name='scripting data']");
             loadingForm.UpdateOutputBox("Located point sets data block.", false);
 
             List<PointSet> allPointSets = new List<PointSet>();
